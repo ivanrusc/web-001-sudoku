@@ -1,1 +1,97 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benvingut a la web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
 
+    <header class="main-header">
+        <div class="header-controls">
+            <div class="dropdown-lang">
+                <button class="btn dropbtn">Idioma ▼</button>
+                <div class="dropdown-content">
+                    <a href="./index.html"><span class="flag flag-ca"></span> Català</a>
+                    <a href="./construccio.html"><span class="flag flag-es"></span> Español</a>
+                    <a href="./construccio.html"><span class="flag flag-en"></span> English</a>
+                </div>
+            </div>
+            <button class="btn theme-toggle">🌙</button>
+        </div>
+        <h1>Benvingut a la web</h1>
+        <a>v0.5.6</a>
+        <nav class="top-nav">
+            <a href="./index.html"><button class="btn">HOME</button></a>
+            <a href="./quisom.html"><button class="btn">Qui som</button></a>
+            <a href="./video-01.html"><button class="btn">video</button></a>
+            <a href="./afiliats.html"><button class="btn">enllaços d’afiliats</button></a>
+            <a href="./contacte.html"><button class="btn">CONTACTAR</button></a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <a href="./sudoku-01/indes.html" target="_blank"><button class="btn">SUDOKU 1</button></a>
+            <a href="./sudoku-02/indes.html" target="_blank"><button class="btn">Sudoku 2</button></a>
+            <a href="./sudoku-03/indes.html" target="_blank"><button class="btn">sudoku 3</button></a>
+            <a href="./sudoku-04/indes.html" target="_blank"><button class="btn">SUDOKU 4</button></a>
+            <a href="./sudoku-05/indes.html" target="_blank"><button class="btn">SUDOKU 5</button></a>
+            <a href="https://amzn.to/3Jki2fN" target="_blank"><button class="btn">Amazon</button></a>
+            <a title="Amazon" href="https://amzn.to/3Jki2fN" target="_blank"><img src="./imatges/amazon-logo_220x97.png" alt="Amazon" /></a>
+            <a href="https://s.click.aliexpress.com/e/_oBLDSuH" target="_blank"><button class="btn">Aliexpress</button></a>
+            <a title="Amazon" href="https://s.click.aliexpress.com/e/_oBLDSuH" target="_blank"><img src="./imatges/AliExpress-Logo_220x124_03.jpeg" alt="Amazon" /></a>
+        </aside>
+
+        <main class="main-content">
+            <h2>Notícies Recents</h2>
+            <article class="news-card">
+                <h3>Qui som</h3>
+                <p>Som un grupet de tècnics que ens encanta remenar i provar coses noves. Ens ho passem bé trastellant amb maquinari com la Raspberry Pi o l’ESP32, i també jugant amb programes i eines com Docker, Home Assistant, InfluxDB, Grafana o Node-RED. A més, ens agrada picar codi en Python, HTML, JavaScript i tot el que ens passi per les mans.</p>
+                <p>Al final, el que fem no és només per aprendre i superar-nos, sinó perquè creiem que la tecnologia pot fer el nostre dia a dia més fàcil i també millorar l’experiència de la gent que ens envolta.</p>
+                <p>Ens motiva experimentar, compartir i, sobretot, gaudir de tot aquest món tecnològic que tant ens apassiona. 🚀</p>
+                <p></p>
+                <p></p>
+            </article>
+            <article class="news-card">
+                <h3>un video</h3>
+                <p><iframe width="560" height="315" src="https://www.youtube.com/embed/e15zTX_Nzck?si=LY_FIaeU47si90R4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+            </article>
+            <article class="news-card">
+                <h3>🔗 Què són els enllaços d’afiliats?</h3>
+                <p>Quan cliques un enllaç d’Amazon o AliExpress i compres, la botiga dóna una petita comissió al creador de contingut.</p>
+                <p>💰 Per a tu comprador:</p>
+                <p> - El preu és exactament el mateix.</p>
+                <p> - No pagues res extra.</p>
+                <p> - Només ajudes el creador que t’ha recomanat el producte.</p>
+            </article>
+        </main>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-social">
+            <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.x.com" target="_blank" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <div class="footer-links">
+            <a href="#">Qui som</a>
+            <a href="#">Publicitat</a>
+            <a href="#">Avís legal</a>
+            <a href="#">Política de privadesa</a>
+            <a href="#">Política de galetes</a>
+            <a href="#">Còpia i distribució</a>
+            <a href="#">Contactar</a>
+        </div>
+        <p>&copy; 2025 La Meva Web. Tots els drets reservats.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js" integrity="sha512-u3fPA7V8qQkM6f/i1iW2l+bU8KzB4tP+h5VbE6/P+sW05J+aM3kQ5b5k+sV2yV2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+</html>
